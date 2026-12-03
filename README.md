@@ -60,16 +60,16 @@ updates them there.
 
 | Plugin | Repo serves | Local build | Status |
 |---|---|---|---|
-| Tessera | 0.12.0 | 0.12.0 | device-proven |
-| Remove Your Data | 0.5.0 (branch `imbuement-first-class`) | 0.5.0 | device-proven |
+| Tessera | 0.12.1 | 0.12.1 | device-proven |
+| Remove Your Data | 0.5.1 | 0.5.1 | device-proven |
 | Conversation | 0.4.7 | 0.4.7 | built |
 | Widgets | 0.1.0 | 0.1.0 | built |
 | Memory (imbuuid-mem) | 0.2.0 | 0.2.0 | built |
-| Forma | 0.3.0 | 0.3.0 | built |
-| Manager | 0.1.1 | 0.1.1 | built |
+| Forma | 0.3.1 | 0.3.1 | built |
+| Manager | 0.1.2 | 0.1.2 | built |
 | Preflight | 0.4.2 | 0.4.2 | built |
 | CLI | 0.2.4 | 0.2.4 | built |
-| Container | 0.5.1 | 0.5.1 | built |
+| Container | 0.5.2 | 0.5.2 | built |
 | Imbue Seat | no repo (package route) | 1.0.0 | built |
 | Imbue Theme | no repo | design only | design |
 
