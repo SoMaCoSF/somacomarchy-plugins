@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 984" width="1400" height="984" font-family="ui-monospace, 'IBM Plex Mono', Menlo, Consolas, monospace">
+<rect x="0" y="0" width="1400" height="984" fill="#08090A"/>
+<text x="40" y="48" font-size="13" fill="#9A978E" text-anchor="start" letter-spacing="3" >WIRE-IN · THE FLEET AT A GLANCE</text>
+<text x="40" y="92" font-size="30" fill="#E8E6E1" text-anchor="start" font-weight="bold" >One serve, every surface, one memory</text>
+<text x="40" y="120" font-size="14" fill="#9A978E" text-anchor="start" >The harness the fleet pages document: plugins call the serve, records land in the store, identity outlives the box.</text>
+<rect x="40" y="148" width="320" height="56" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="56" y="170" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >SOMACOMARCHY-PLUGINS</text>
+<text x="56" y="188" font-size="12" fill="#9A978E" text-anchor="start" >this repo · fleet.json + README, no code</text>
+<rect x="1040" y="148" width="320" height="56" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="1056" y="170" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >IMBUE</text>
+<text x="1056" y="188" font-size="12" fill="#9A978E" text-anchor="start" >summons · state back · receipts return</text>
+<polygon points="264,316 232,365 168,365 136,316 168,267 232,267" fill="#101214" stroke="#E8E6E1" stroke-width="2"/>
+<text x="200" y="312" font-size="13" fill="#E8E6E1" text-anchor="middle" font-weight="bold" >MANAGER</text>
+<text x="200" y="332" font-size="10" fill="#9A978E" text-anchor="middle" >the fleet panel</text>
+<line x1="200" y1="208" x2="200" y2="248" stroke="#E8E6E1" stroke-width="1"/>
+<line x1="200" y1="248" x2="196.565051071529" y2="239.68127859230782" stroke="#E8E6E1" stroke-width="1"/>
+<line x1="200" y1="248" x2="203.434948928471" y2="239.68127859230782" stroke="#E8E6E1" stroke-width="1"/>
+<text x="212" y="232" font-size="11" fill="#565A60" text-anchor="start" >reads fleet.json</text>
+<polygon points="800,428 750,504 650,504 600,428 650,352 750,352" fill="#101214" stroke="#E8E6E1" stroke-width="3"/>
+<text x="700" y="420" font-size="20" fill="#E8E6E1" text-anchor="middle" font-weight="bold" >TESSERAX</text>
+<text x="700" y="444" font-size="11" fill="#9A978E" text-anchor="middle" >the serve · loopback</text>
+<polygon points="764,224 732,273 668,273 636,224 668,175 732,175" fill="#101214" stroke="#E8E6E1" stroke-width="2"/>
+<text x="700" y="222" font-size="13" fill="#E8E6E1" text-anchor="middle" font-weight="bold" >TESSERA</text>
+<text x="700" y="240" font-size="10" fill="#9A978E" text-anchor="middle" >the seat</text>
+<polygon points="484,316 452,365 388,365 356,316 388,267 452,267" fill="#101214" stroke="#E8E6E1" stroke-width="2"/>
+<text x="420" y="314" font-size="13" fill="#E8E6E1" text-anchor="middle" font-weight="bold" >CONVERSATION</text>
+<text x="420" y="332" font-size="10" fill="#9A978E" text-anchor="middle" >chat panel</text>
+<polygon points="1044,316 1012,365 948,365 916,316 948,267 1012,267" fill="#101214" stroke="#E8E6E1" stroke-width="2"/>
+<text x="980" y="314" font-size="13" fill="#E8E6E1" text-anchor="middle" font-weight="bold" >FORMA</text>
+<text x="980" y="332" font-size="10" fill="#9A978E" text-anchor="middle" >geometry</text>
+<polygon points="484,548 452,597 388,597 356,548 388,499 452,499" fill="#101214" stroke="#E8E6E1" stroke-width="2"/>
+<text x="420" y="538" font-size="13" fill="#E8E6E1" text-anchor="middle" font-weight="bold" >REMOVE</text>
+<text x="420" y="556" font-size="13" fill="#E8E6E1" text-anchor="middle" font-weight="bold" >YOUR DATA</text>
+<text x="420" y="574" font-size="10" fill="#9A978E" text-anchor="middle" >cases, on-box</text>
+<line x1="700" y1="292" x2="700" y2="324" stroke="#565A60" stroke-width="1"/>
+<line x1="700" y1="324" x2="696.5650510715291" y2="315.6812785923078" stroke="#565A60" stroke-width="1"/>
+<line x1="700" y1="324" x2="703.4349489284709" y2="315.6812785923078" stroke="#565A60" stroke-width="1"/>
+<line x1="488" y1="340" x2="596" y2="396" stroke="#565A60" stroke-width="1"/>
+<line x1="596" y1="396" x2="587.0338514236586" y2="395.2201412262658" stroke="#565A60" stroke-width="1"/>
+<line x1="596" y1="396" x2="590.1961833252616" y2="389.1213582731743" stroke="#565A60" stroke-width="1"/>
+<line x1="912" y1="340" x2="804" y2="396" stroke="#565A60" stroke-width="1"/>
+<line x1="804" y1="396" x2="809.8038166747384" y2="389.1213582731743" stroke="#565A60" stroke-width="1"/>
+<line x1="804" y1="396" x2="812.9661485763414" y2="395.2201412262658" stroke="#565A60" stroke-width="1"/>
+<line x1="488" y1="524" x2="624" y2="488" stroke="#565A60" stroke-width="1"/>
+<line x1="624" y1="488" x2="616.8372264019226" y2="493.44928200616243" stroke="#565A60" stroke-width="1"/>
+<line x1="624" y1="488" x2="615.0792706501984" y2="486.808115832982" stroke="#565A60" stroke-width="1"/>
+<text x="716" y="316" font-size="11" fill="#565A60" text-anchor="start" >every surface calls the serve</text>
+<line x1="268" y1="316" x2="356" y2="316" stroke="#565A60" stroke-width="1"/>
+<line x1="356" y1="316" x2="347.6812785923078" y2="319.434948928471" stroke="#565A60" stroke-width="1"/>
+<line x1="356" y1="316" x2="347.6812785923078" y2="312.565051071529" stroke="#565A60" stroke-width="1"/>
+<line x1="1040" y1="428" x2="1052" y2="428" stroke="#565A60" stroke-width="1" stroke-dasharray="6 4"/>
+<line x1="1052" y1="428" x2="1043.6812785923078" y2="431.434948928471" stroke="#565A60" stroke-width="1"/>
+<line x1="1052" y1="428" x2="1043.6812785923078" y2="424.565051071529" stroke="#565A60" stroke-width="1"/>
+<line x1="1052" y1="428" x2="1052" y2="204" stroke="#565A60" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="1064" y="340" font-size="11" fill="#565A60" text-anchor="start" >summon route (design)</text>
+<rect x="1080" y="600" width="280" height="52" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="1096" y="622" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >IMBUE SEAT</text>
+<text x="1096" y="640" font-size="12" fill="#9A978E" text-anchor="start" >package route · seats the app</text>
+<rect x="1080" y="664" width="280" height="52" fill="#101214" stroke="#2A2D31" stroke-width="1" stroke-dasharray="6 4"/>
+<text x="1096" y="686" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >IMBUE THEME</text>
+<text x="1096" y="704" font-size="12" fill="#9A978E" text-anchor="start" >design · nothing to install yet</text>
+<rect x="240" y="716" width="920" height="84" fill="#101214" stroke="#C9A227" stroke-width="2"/>
+<text x="264" y="748" font-size="14" fill="#E8E6E1" text-anchor="start" font-weight="bold" >IMBUUID-MEM · THE APPEND-ONLY STORE</text>
+<text x="264" y="772" font-size="12" fill="#9A978E" text-anchor="start" >every record carries its surface · pulls are exact sets</text>
+<rect x="764" y="736" width="124" height="36" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="776" y="759" font-size="12" fill="#E8E6E1" text-anchor="start" >conversation</text>
+<rect x="900" y="736" width="68" height="36" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="912" y="759" font-size="12" fill="#E8E6E1" text-anchor="start" >panel</text>
+<rect x="980" y="736" width="60" height="36" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="992" y="759" font-size="12" fill="#E8E6E1" text-anchor="start" >note</text>
+<rect x="1052" y="736" width="84" height="36" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="1064" y="759" font-size="12" fill="#E8E6E1" text-anchor="start" >capture</text>
+<line x1="420" y1="616" x2="420" y2="712" stroke="#565A60" stroke-width="1"/>
+<line x1="420" y1="712" x2="416.565051071529" y2="703.6812785923079" stroke="#565A60" stroke-width="1"/>
+<line x1="420" y1="712" x2="423.434948928471" y2="703.6812785923079" stroke="#565A60" stroke-width="1"/>
+<line x1="980" y1="384" x2="980" y2="712" stroke="#565A60" stroke-width="1"/>
+<line x1="980" y1="712" x2="976.5650510715291" y2="703.6812785923079" stroke="#565A60" stroke-width="1"/>
+<line x1="980" y1="712" x2="983.4349489284709" y2="703.6812785923079" stroke="#565A60" stroke-width="1"/>
+<text x="452" y="668" font-size="11" fill="#565A60" text-anchor="start" >records land here</text>
+<line x1="700" y1="804" x2="700" y2="848" stroke="#C9A227" stroke-width="3"/>
+<line x1="700" y1="848" x2="696.5650510715291" y2="839.6812785923079" stroke="#C9A227" stroke-width="3"/>
+<line x1="700" y1="848" x2="703.4349489284709" y2="839.6812785923079" stroke="#C9A227" stroke-width="3"/>
+<rect x="240" y="852" width="920" height="72" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="264" y="884" font-size="14" fill="#E8E6E1" text-anchor="start" font-weight="bold" >IDENTITY REPO · SoMaCoSF/muse-identity</text>
+<text x="264" y="908" font-size="12" fill="#9A978E" text-anchor="start" >per-agent identity + mailboxes · git is the transport · agents outlive any one machine</text>
+<text x="40" y="960" font-size="12" fill="#565A60" text-anchor="start" >Solid = built or device-proven · dashed = design or specified · gold = the record, and where it goes next</text>
+</svg>

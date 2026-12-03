@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 724" width="1240" height="724" font-family="ui-monospace, 'IBM Plex Mono', Menlo, Consolas, monospace">
+<rect x="0" y="0" width="1240" height="724" fill="#08090A"/>
+<text x="40" y="48" font-size="13" fill="#9A978E" text-anchor="start" letter-spacing="3" >WIRE-IN · SOMACOMARCHY.IMBUE-SEAT</text>
+<text x="40" y="92" font-size="30" fill="#E8E6E1" text-anchor="start" font-weight="bold" >Imbue Seat: the app, seated on stock Omarchy</text>
+<text x="40" y="120" font-size="14" fill="#9A978E" text-anchor="start" >v1.0.0 · package route, no plugin repo · BUILT · device proof (Wayland seat) still owed</text>
+<polygon points="248,332 202,402 110,402 64,332 110,262 202,262" fill="#101214" stroke="#E8E6E1" stroke-width="2"/>
+<text x="156" y="338" font-size="17" fill="#E8E6E1" text-anchor="middle" font-weight="bold" >SEAT</text>
+<text x="156" y="444" font-size="11" fill="#9A978E" text-anchor="middle" >somacomarchy.imbue-seat</text>
+<text x="156" y="476" font-size="11" fill="#565A60" text-anchor="middle" letter-spacing="2" >THE PACKAGE</text>
+<text x="296" y="176" font-size="12" fill="#9A978E" text-anchor="start" letter-spacing="2" >CALLER BINS · THE PANEL'S OWN VERBS</text>
+<rect x="296" y="190" width="360" height="52" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="312" y="212" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >install-seat.sh</text>
+<text x="312" y="230" font-size="12" fill="#9A978E" text-anchor="start" >the package installer (the route in)</text>
+<rect x="296" y="250" width="360" height="52" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="312" y="272" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >imbue-seat-launch</text>
+<text x="312" y="290" font-size="12" fill="#9A978E" text-anchor="start" >binary resolution · seat guard · summon mode</text>
+<rect x="296" y="310" width="360" height="52" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="312" y="332" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >uninstall-seat.sh</text>
+<text x="312" y="350" font-size="12" fill="#9A978E" text-anchor="start" >removes the seat, backups stay</text>
+<line x1="252" y1="332" x2="292" y2="332" stroke="#E8E6E1" stroke-width="1"/>
+<line x1="292" y1="332" x2="283.6812785923078" y2="335.434948928471" stroke="#E8E6E1" stroke-width="1"/>
+<line x1="292" y1="332" x2="283.6812785923078" y2="328.565051071529" stroke="#E8E6E1" stroke-width="1"/>
+<text x="736" y="176" font-size="12" fill="#9A978E" text-anchor="start" letter-spacing="2" >CALLS</text>
+<rect x="736" y="190" width="464" height="52" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="752" y="212" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >the Imbue binary</text>
+<text x="752" y="230" font-size="12" fill="#9A978E" text-anchor="start" >debug build artifact, 480 MB · ARTIFACT.json is its record</text>
+<rect x="736" y="250" width="464" height="52" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="752" y="272" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >Hyprland / the shell</text>
+<text x="752" y="290" font-size="12" fill="#9A978E" text-anchor="start" >the seat the app opens on</text>
+<line x1="660" y1="332" x2="732" y2="332" stroke="#E8E6E1" stroke-width="1"/>
+<line x1="732" y1="332" x2="723.6812785923079" y2="335.434948928471" stroke="#E8E6E1" stroke-width="1"/>
+<line x1="732" y1="332" x2="723.6812785923079" y2="328.565051071529" stroke="#E8E6E1" stroke-width="1"/>
+<text x="736" y="320" font-size="12" fill="#565A60" text-anchor="start" >Not a plugin add: the seat is a package. The founder's ruling</text>
+<text x="736" y="338" font-size="12" fill="#565A60" text-anchor="start" >(SOM-DOC-11010): seat on stock, the fork stays fallback</text>
+<line x1="40" y1="560" x2="1200" y2="560" stroke="#2A2D31" stroke-width="1"/>
+<text x="40" y="592" font-size="12" fill="#9A978E" text-anchor="start" letter-spacing="2" >WRITES</text>
+<rect x="40" y="608" width="408" height="36" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="52" y="631" font-size="13" fill="#E8E6E1" text-anchor="start" >journal lines on failure · no memory records yet</text>
+<text x="40" y="684" font-size="12" fill="#9A978E" text-anchor="start" letter-spacing="2" >UPDATE</text>
+<text x="120" y="684" font-size="13" fill="#E8E6E1" text-anchor="start" >package route: re-run install-seat.sh with a newer package · there is no repo to check against</text>
+</svg>
