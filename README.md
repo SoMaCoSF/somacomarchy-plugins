@@ -65,7 +65,7 @@ updates them there.
 | Conversation | 0.4.8 | 0.4.8 | built |
 | Widgets | 0.1.0 | 0.1.0 | built |
 | Memory (imbuuid-mem) | 0.2.1 | 0.2.1 | built |
-| Forma | 0.4.7 | 0.4.7 | built |
+| Forma | 0.4.8 | 0.4.8 | built |
 | Manager | 0.1.4 | 0.1.4 | built |
 | Preflight | 0.4.5 | 0.4.5 | built |
 | CLI | 0.2.8 | 0.2.8 | built |
