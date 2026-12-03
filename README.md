@@ -60,9 +60,9 @@ updates them there.
 
 | Plugin | Repo serves | Local build | Status |
 |---|---|---|---|
-| Tessera | 0.12.1 | 0.12.1 | device-proven |
+| Tessera | 0.12.2 | 0.12.2 | built |
 | Remove Your Data | 0.5.2 | 0.5.2 | device-proven |
-| Conversation | 0.4.7 | 0.4.7 | built |
+| Conversation | 0.4.8 | 0.4.8 | built |
 | Widgets | 0.1.0 | 0.1.0 | built |
 | Memory (imbuuid-mem) | 0.2.1 | 0.2.1 | built |
 | Forma | 0.4.5 | 0.4.5 | built |
