@@ -55,7 +55,7 @@
     "name": "Preflight",
     "repo": "https://github.com/SoMaCoSF/omarchy-preflight",
     "status": "built",
-    "version": "0.2.5"
+    "version": "0.3.0"
   },
   {
     "id": "somacomarchy.cli",
