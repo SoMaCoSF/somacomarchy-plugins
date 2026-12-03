@@ -65,6 +65,7 @@ updates them there.
 | Memory (imbuuid-mem) | 0.2.0 | 0.2.0 | built |
 | Forma | 0.3.0 | 0.3.0 | built |
 | Manager | 0.1.1 | 0.1.1 | built |
+| Preflight | 0.1.0 | 0.1.0 | built |
 | Imbue Seat | no repo (package route) | 1.0.0 | built |
 | Imbue Theme | no repo | design only | design |
 
@@ -257,6 +258,39 @@ them from one surface, one verdict line per action.
 
 ![Manager wire-in](diagrams/wire-manager.svg)
 
+### Preflight (`somacomarchy.preflight`): built
+
+The fleet box checker, as a panel: a graded checklist of everything a
+fleet box needs (shell, tools, toolchains, capture, the serve stack, the
+fleet itself against this index, state, loopback services, MCP servers,
+and the manual checks no script may grade), with PASS / MISSING /
+OPTIONAL / UNKNOWN / MANUAL and a remedy on every miss. It installs
+nothing and starts nothing.
+
+- Repo: https://github.com/SoMaCoSF/omarchy-preflight
+- Install: `omarchy plugin add https://github.com/SoMaCoSF/omarchy-preflight --enable`
+- Versions: the repo serves 0.1.0, landed 2026-12-02 (SOM-DOC-11044).
+  The design source is the omarchy-preflight skill (SOM-DOC-11036),
+  which stays as the reference implementation; this plugin is the
+  shipped form, and its suite proves the two emit identical grades in
+  the same environments.
+- The checklist is data: `checks.json` ships in the plugin tree as the
+  seed manifest (40 entries; two generators expand it to the full 47
+  items against the box's own fleet index), and no item is hardcoded in
+  the runner.
+- Seats (tabs): Checks, Results, Manifest, State, Docs. The Checks tab
+  is a selector: a checkbox per item, all/none per section, persisted by
+  the panel; Run executes exactly the ticked set, and an unticked item
+  cannot fail the run. The Manifest tab is the panel-editing law applied
+  to the checklist itself: anyone can add a check, remove one, or reset
+  from the panel — edits write the operator's override in the plugin's
+  state dir, and the shipped seed is never rewritten.
+- Records: one imbuuid-mem record per run (kind `panel`, surface
+  `preflight`) when the mem plugin is installed, with the absence
+  stated when it is not.
+
+![Preflight wire-in](diagrams/wire-preflight.svg)
+
 ### Imbue Seat (`somacomarchy.imbue-seat`): built
 
 Seats the Imbue app itself on a stock Omarchy install. Package route, no
@@ -442,6 +476,11 @@ claim is only as strong as its check.
   pushed copies at landing (Conversation 25/25, Memory 29/29, Forma
   38/38, Manager 15/15), the manager rewire at 21/21, and Tessera-Crew
   at 30/30 against a fake serve.
+- **Preflight:** 12/12 on final bytes and again from the pushed copy of
+  its own repo, including byte-grade parity with the skill checker
+  (SOM-DOC-11036) in a fake-box fixture (47 items: 40 PASS, 0 MISSING,
+  1 OPTIONAL, 0 UNKNOWN, 6 MANUAL) and on the build machine's real
+  environment (39 items, identical grades).
 - **Device-proven:** the Tessera plugin and the local model answering on
   the founder's Omarchy box; all four per-plugin repos installed and
   enabled on that box through the standard mechanic on 2026-12-02; the

@@ -295,6 +295,24 @@ def main():
          "itself: a row in its own list · an installed build ahead of its repo is never overwritten",
          callnote="Seats: Fleet source · Plugins · repo:null entries (Seat, Theme) render as info rows with no install control")
 
+    wire("wire-preflight.svg", "WIRE-IN · SOMACOMARCHY.PREFLIGHT",
+         "Preflight: the box, graded against the fleet's own records",
+         "v0.1.0 · repo serves 0.1.0 · BUILT · the checklist is data, editable from the panel (SOM-DOC-11044)",
+         "PREFLIGHT", "somacomarchy.preflight",
+         [("preflight-run", "runs exactly the selected checks · read-only"),
+          ("preflight-probe", "manifest + selection + last run as JSON"),
+          ("preflight-manifest", "add / remove / reset · writes the override"),
+          ("preflight-state", "selection + settings, persisted by the panel"),
+          ("preflight-update-check", "the 11016 check verb"),
+          ("preflight-docs", "the Docs seat's shipped texts")],
+         [("checks.json (the seed)", "the checklist as data · the state-dir override outranks it"),
+          ("the box itself", "PATH · files · loopback ports · the fleet index on the box"),
+          ("the fleet's records", "every item names the record it came from")],
+         ["run receipts · kind panel, surface = preflight (via mem-add, when mem is installed)",
+          "last-run.json + runs.jsonl in its own state dir"],
+         "bin/preflight-update applies the 11016 flow against its own repo · ahead is a fact, never an offer",
+         callnote="Tabs: Checks · Results · Manifest · State · Docs · the seed is never rewritten; Reset deletes the override")
+
     wire("wire-seat.svg", "WIRE-IN · SOMACOMARCHY.IMBUE-SEAT",
          "Imbue Seat: the app, seated on stock Omarchy",
          "v1.0.0 · package route, no plugin repo · BUILT · device proof (Wayland seat) still owed",

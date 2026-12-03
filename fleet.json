@@ -50,6 +50,14 @@
     "version": "0.1.1"
   },
   {
+    "id": "somacomarchy.preflight",
+    "install": "omarchy plugin add https://github.com/SoMaCoSF/omarchy-preflight --enable",
+    "name": "Preflight",
+    "repo": "https://github.com/SoMaCoSF/omarchy-preflight",
+    "status": "built",
+    "version": "0.1.0"
+  },
+  {
     "id": "somacomarchy.imbue-seat",
     "install": null,
     "name": "Imbue Seat",
