@@ -96,5 +96,14 @@
     "repo": null,
     "status": "design",
     "version": null
+  },
+  {
+    "id": "somacomarchy.widgets",
+    "install": "omarchy plugin add https://github.com/SoMaCoSF/omarchy-widget-board --enable",
+    "name": "Widgets",
+    "note": "The widget board (SOM-DOC-11063): both widget forms at card size, data through the container machinery. Repo named omarchy-widget-board because omarchy-widgets already exists on the account (an unrelated 2026-09 project, untouched).",
+    "repo": "https://github.com/SoMaCoSF/omarchy-widget-board",
+    "status": "built",
+    "version": "0.1.0"
   }
 ]
