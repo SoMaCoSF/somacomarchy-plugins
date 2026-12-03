@@ -66,7 +66,7 @@ updates them there.
 | Memory (imbuuid-mem) | 0.2.0 | 0.2.0 | built |
 | Forma | 0.3.0 | 0.3.0 | built |
 | Manager | 0.1.1 | 0.1.1 | built |
-| Preflight | 0.4.0 | 0.4.0 | built |
+| Preflight | 0.4.1 | 0.4.1 | built |
 | CLI | 0.2.2 | 0.2.2 | built |
 | Container | 0.3.2 | 0.3.2 | built |
 | Imbue Seat | no repo (package route) | 1.0.0 | built |
