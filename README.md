@@ -68,7 +68,7 @@ updates them there.
 | Manager | 0.1.1 | 0.1.1 | built |
 | Preflight | 0.2.4 | 0.2.4 | built |
 | CLI | 0.2.0 | 0.2.0 | built |
-| Container | 0.1.1 | 0.1.1 | built |
+| Container | 0.2.0 | 0.2.0 | built |
 | Imbue Seat | no repo (package route) | 1.0.0 | built |
 | Imbue Theme | no repo | design only | design |
 
@@ -351,9 +351,9 @@ and a conversation box docked to the displayed instance.
 
 - Repo: https://github.com/SoMaCoSF/omarchy-container
 - Install: `omarchy plugin add https://github.com/SoMaCoSF/omarchy-container --enable`
-- Versions: the repo serves 0.1.1, landed 2026-12-02 (SOM-DOC-11058):
-  the keybinding reconciliation — keys.json adopts the 11058 global
-  map, the loader reads the full KB2 shape, problems stated not fatal.
+- Versions: the repo serves 0.2.0, landed 2026-12-02 (SOM-DOC-11056):
+  God's View — the switcher merges the fleet index with the local
+  scan, greyed rows select-to-act; Settings and Docs are own seats.
 - Admission is the birth act: the container checks the
   surface's registration, enforces its declared capability
   ceiling (an over-request is refused and receipted, never
