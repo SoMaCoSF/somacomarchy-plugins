@@ -66,7 +66,7 @@ updates them there.
 | Memory (imbuuid-mem) | 0.2.0 | 0.2.0 | built |
 | Forma | 0.3.0 | 0.3.0 | built |
 | Manager | 0.1.1 | 0.1.1 | built |
-| Preflight | 0.2.4 | 0.2.4 | built |
+| Preflight | 0.2.5 | 0.2.5 | built |
 | CLI | 0.2.0 | 0.2.0 | built |
 | Container | 0.2.0 | 0.2.0 | built |
 | Imbue Seat | no repo (package route) | 1.0.0 | built |
@@ -277,7 +277,7 @@ nothing and starts nothing.
 
 - Repo: https://github.com/SoMaCoSF/omarchy-preflight
 - Install: `omarchy plugin add https://github.com/SoMaCoSF/omarchy-preflight --enable`
-- Versions: the repo serves 0.2.4, landed 2026-12-02 (SOM-DOC-11058):
+- Versions: the repo serves 0.2.5, landed 2026-12-02 (SOM-DOC-11058):
   the 11058 keymap adopted verbatim in the container registration
   (13 entries; the Esc declaration dropped — a reserved key).
   Before it, 0.2.3: the container migration — a chat-surface.json
