@@ -61,7 +61,7 @@ updates them there.
 |---|---|---|---|
 | Tessera | 0.12.0 | 0.12.0 | device-proven |
 | Remove Your Data | 0.5.0 (branch `imbuement-first-class`) | 0.5.0 | device-proven |
-| Conversation | 0.3.0 | 0.3.0 | built |
+| Conversation | 0.4.1 | 0.4.1 | built |
 | Memory (imbuuid-mem) | 0.2.0 | 0.2.0 | built |
 | Forma | 0.3.0 | 0.3.0 | built |
 | Manager | 0.1.1 | 0.1.1 | built |
@@ -142,7 +142,7 @@ target, `omarchy-shell somacomarchy.conversation open`.
 
 - Repo: https://github.com/SoMaCoSF/omarchy-conversation
 - Install: `omarchy plugin add https://github.com/SoMaCoSF/omarchy-conversation --enable`
-- Versions: the repo serves 0.3.0 (landed 2026-12-02): the two doors
+- Versions: the repo serves 0.4.1 (landed 2026-12-02): the two doors
   and the tab grammar (0.2.0), then the conformance build (the update
   button, the State tab, the Docs seat). The build on the founder's box
   is 0.1.0, which ran there (the panel rendered, the thread was live,
