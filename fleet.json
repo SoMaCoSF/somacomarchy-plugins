@@ -49,7 +49,7 @@
     "name": "Manager",
     "repo": "https://github.com/SoMaCoSF/omarchy-manager",
     "status": "built",
-    "version": "0.1.4"
+    "version": "0.1.5"
   },
   {
     "id": "somacomarchy.preflight",
