@@ -127,8 +127,8 @@
   },
   {
     "id": "somacomarchy.container-redo",
-    "install": "omarchy plugin add https://github.com/SoMaCoSF/omarchy-container --enable",
-    "name": "Container",
+    "install": "omarchy plugin add https://github.com/SoMaCoSF/omarchy-container-redo --enable",
+    "name": "Container (Redo candidate)",
     "repo": "https://github.com/SoMaCoSF/omarchy-container-redo",
     "status": "built",
     "version": "0.1.0",
