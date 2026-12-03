@@ -132,7 +132,7 @@
     "repo": "https://github.com/SoMaCoSF/omarchy-container-redo",
     "status": "built",
     "version": "0.1.0",
-    "note": "God's View landed 2026-12-02 (SOM-DOC-11056): the switcher merges this index with the box's local scan — every panel with its state, greyed rows select-to-act.",
-    "head": "f1ecea3"
+    "note": "LCARS-HEX redo candidate (SOM-DOC-11066): board-first, Close anchored in no layout, stable versioned-QML loader. Runs beside the old container; the swap is the founder’s call after box time.",
+    "head": "bc4ae14"
   }
 ]
