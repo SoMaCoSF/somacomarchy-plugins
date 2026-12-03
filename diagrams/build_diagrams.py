@@ -313,6 +313,24 @@ def main():
          "bin/preflight-update applies the 11016 flow against its own repo · ahead is a fact, never an offer",
          callnote="Tabs: Checks · Results · Manifest · State · Docs · the seed is never rewritten; Reset deletes the override")
 
+    wire("wire-cli.svg", "WIRE-IN · SOMACOMARCHY.CLI",
+         "CLI: the somacomarchy command, carried by its panel",
+         "v0.1.0 · repo serves 0.1.0 · BUILT · the command byte-identical to SOM-DOC-11051 (SOM-DOC-11055)",
+         "CLI", "somacomarchy.cli",
+         [("somacomarchy", "the command itself · read / act / sensitive classes · --json"),
+          ("cli-install", "Install / Repair · --remove restores · backup-first, idempotent"),
+          ("cli-probe", "the installed command's state as JSON"),
+          ("cli-state", "ST1-ST5 in the standard shape"),
+          ("cli-update-check", "the 11016 check verb · the clone grades, the fetch advises"),
+          ("cli-update", "applies the 11016 flow against its own repo")],
+         [("~/.local/bin", "where the command and its fleet.json land"),
+          ("its own repo", "the update check's fresh clone"),
+          ("the command's state dir", "invocations.jsonl, append-only")],
+         ["invocation receipts · the command's own invocations.jsonl",
+          "verdicts.jsonl in ~/.local/state/omarchy/cli-panel"],
+         "bin/cli-update applies the 11016 flow · after a plugin update, one Install / Repair tap brings the installed command current",
+         callnote="Tabs: Status · State · Docs · no chat surface registered: the command's agent face lives in the CLI itself")
+
     wire("wire-seat.svg", "WIRE-IN · SOMACOMARCHY.IMBUE-SEAT",
          "Imbue Seat: the app, seated on stock Omarchy",
          "v1.0.0 · package route, no plugin repo · BUILT · device proof (Wayland seat) still owed",

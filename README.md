@@ -66,6 +66,7 @@ updates them there.
 | Forma | 0.3.0 | 0.3.0 | built |
 | Manager | 0.1.1 | 0.1.1 | built |
 | Preflight | 0.2.2 | 0.2.2 | built |
+| CLI | 0.1.0 | 0.1.0 | built |
 | Imbue Seat | no repo (package route) | 1.0.0 | built |
 | Imbue Theme | no repo | design only | design |
 
@@ -293,6 +294,37 @@ nothing and starts nothing.
   stated when it is not.
 
 ![Preflight wire-in](diagrams/wire-preflight.svg)
+
+### CLI (`somacomarchy.cli`): built
+
+The carrier for the `somacomarchy` command (SOM-DOC-11051):
+the command ships in the plugin tree byte-identical, and
+the panel is how it gets onto the box and stays current.
+
+- Repo: https://github.com/SoMaCoSF/omarchy-cli
+- Install: `omarchy plugin add https://github.com/SoMaCoSF/omarchy-cli --enable`
+- Versions: the repo serves 0.1.0, landed 2026-12-02 (SOM-DOC-11055).
+- The panel's Install / Repair button runs `bin/cli-install` —
+  install-cli.sh from the 11051 tree under its plugin name:
+  the command and its fleet.json land in `~/.local/bin` (a
+  replaced, differing file is backed up first) and the alias
+  block rides the same installer into the shell rc files,
+  marker-delimited and idempotent; Remove runs its
+  `--remove`, which restores. After the plugin itself
+  updates, one Install / Repair tap brings the installed
+  command current — the Status tab reads the command's own
+  `--version` answers and says plainly when the installed
+  copy is stale.
+- Seats (tabs): Status, State, Docs. The panel registers no
+  chat surface: the command's agent face (`--json`,
+  invocation receipts, the read / act / sensitive classes)
+  lives in the CLI itself.
+- Records: the command's append-only `invocations.jsonl` in
+  its own state dir (the panel's Records block counts it);
+  the panel's own `verdicts.jsonl` in
+  `~/.local/state/omarchy/cli-panel`.
+
+![CLI wire-in](diagrams/wire-cli.svg)
 
 ### Imbue Seat (`somacomarchy.imbue-seat`): built
 
