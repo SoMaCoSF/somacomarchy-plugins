@@ -66,7 +66,7 @@ updates them there.
 | Forma | 0.3.0 | 0.3.0 | built |
 | Manager | 0.1.1 | 0.1.1 | built |
 | Preflight | 0.2.2 | 0.2.2 | built |
-| CLI | 0.1.0 | 0.1.0 | built |
+| CLI | 0.1.1 | 0.1.1 | built |
 | Imbue Seat | no repo (package route) | 1.0.0 | built |
 | Imbue Theme | no repo | design only | design |
 
@@ -303,7 +303,7 @@ the panel is how it gets onto the box and stays current.
 
 - Repo: https://github.com/SoMaCoSF/omarchy-cli
 - Install: `omarchy plugin add https://github.com/SoMaCoSF/omarchy-cli --enable`
-- Versions: the repo serves 0.1.0, landed 2026-12-02 (SOM-DOC-11055).
+- Versions: the repo serves 0.1.1, landed 2026-12-02 (SOM-DOC-11055).
 - The panel's Install / Repair button runs `bin/cli-install` —
   install-cli.sh from the 11051 tree under its plugin name:
   the command and its fleet.json land in `~/.local/bin` (a
