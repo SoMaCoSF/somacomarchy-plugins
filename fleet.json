@@ -33,7 +33,7 @@
     "name": "Memory",
     "repo": "https://github.com/SoMaCoSF/omarchy-imbuuid-mem",
     "status": "built",
-    "version": "0.2.1"
+    "version": "0.2.2"
   },
   {
     "id": "somacomarchy.forma",
@@ -55,7 +55,7 @@
     "id": "somacomarchy.preflight",
     "install": "omarchy plugin add https://github.com/SoMaCoSF/omarchy-preflight --enable",
     "name": "Preflight",
-    "note": "The repo serves v0.4.0 (landed 2026-12-03, SOM-DOC-11044): self-healing for the platform — enablement graded from the running shell's effective config cross-checked against the user shell.json under the shell's own rule (bar.layout is where bar-widget plugins are enabled; a conflict grades UNKNOWN and never heals), the aliases block graded by cli-install's own marker rule, and computed heal actions (fleet install/enable/update, registration stale copy, CLI block + placement) behind bin/preflight-heal and the panel's Heal buttons; system/toolchain items never heal. The box still runs v0.3.1 until the founder updates it there.",
+    "note": "The repo serves v0.4.0 (landed 2026-12-03, SOM-DOC-11044): self-healing for the platform \u2014 enablement graded from the running shell's effective config cross-checked against the user shell.json under the shell's own rule (bar.layout is where bar-widget plugins are enabled; a conflict grades UNKNOWN and never heals), the aliases block graded by cli-install's own marker rule, and computed heal actions (fleet install/enable/update, registration stale copy, CLI block + placement) behind bin/preflight-heal and the panel's Heal buttons; system/toolchain items never heal. The box still runs v0.3.1 until the founder updates it there.",
     "repo": "https://github.com/SoMaCoSF/omarchy-preflight",
     "status": "built",
     "version": "0.4.7",
@@ -77,7 +77,7 @@
     "repo": "https://github.com/SoMaCoSF/omarchy-container",
     "status": "built",
     "version": "0.5.3",
-    "note": "God's View landed 2026-12-02 (SOM-DOC-11056): the switcher merges this index with the box's local scan — every panel with its state, greyed rows select-to-act.",
+    "note": "God's View landed 2026-12-02 (SOM-DOC-11056): the switcher merges this index with the box's local scan \u2014 every panel with its state, greyed rows select-to-act.",
     "head": "f1ecea3"
   },
   {
@@ -113,7 +113,7 @@
     "version": null,
     "package": {
       "script": null,
-      "why": "design-only (SOM-DOC-11008): the theme exists as a design record and a payload skeleton that is not installed anywhere; no installer exists yet — installing it is a device act for a later tranche"
+      "why": "design-only (SOM-DOC-11008): the theme exists as a design record and a payload skeleton that is not installed anywhere; no installer exists yet \u2014 installing it is a device act for a later tranche"
     }
   },
   {
@@ -132,7 +132,7 @@
     "repo": "https://github.com/SoMaCoSF/omarchy-container-redo",
     "status": "built",
     "version": "0.1.0",
-    "note": "LCARS-HEX redo candidate (SOM-DOC-11066): board-first, Close anchored in no layout, stable versioned-QML loader. Runs beside the old container; the swap is the founder’s call after box time.",
+    "note": "LCARS-HEX redo candidate (SOM-DOC-11066): board-first, Close anchored in no layout, stable versioned-QML loader. Runs beside the old container; the swap is the founder\u2019s call after box time.",
     "head": "bc4ae14"
   }
 ]
