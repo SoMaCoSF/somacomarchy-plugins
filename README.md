@@ -64,7 +64,7 @@ updates them there.
 | Remove Your Data | 0.5.1 | 0.5.1 | device-proven |
 | Conversation | 0.4.7 | 0.4.7 | built |
 | Widgets | 0.1.0 | 0.1.0 | built |
-| Memory (imbuuid-mem) | 0.2.0 | 0.2.0 | built |
+| Memory (imbuuid-mem) | 0.2.1 | 0.2.1 | built |
 | Forma | 0.3.1 | 0.3.1 | built |
 | Manager | 0.1.2 | 0.1.2 | built |
 | Preflight | 0.4.2 | 0.4.2 | built |
