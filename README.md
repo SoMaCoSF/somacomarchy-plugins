@@ -62,7 +62,7 @@ updates them there.
 |---|---|---|---|
 | Tessera | 0.12.2 | 0.12.2 | built |
 | Remove Your Data | 0.5.3 | 0.5.3 | built |
-| Conversation | 0.4.8 | 0.4.8 | built |
+| Conversation | 0.4.9 | 0.4.9 | built |
 | Widgets | 0.1.0 | 0.1.0 | built |
 | Memory (imbuuid-mem) | 0.2.1 | 0.2.1 | built |
 | Forma | 0.4.9 | 0.4.9 | built |
