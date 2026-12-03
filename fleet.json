@@ -6,7 +6,7 @@
     "note": "The repo serves v0.12.0 (landed 2026-12-02: billing traces, the SOM-DOC-11016 update contract, the Infomarchy launch fixes). The box still runs v0.11.0 until the founder updates it there.",
     "repo": "https://github.com/SoMaCoSF/omarchy-tessera",
     "status": "device-proven",
-    "version": "0.12.2"
+    "version": "0.13.0"
   },
   {
     "id": "somacomarchy.removeyourdata",

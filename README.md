@@ -60,7 +60,7 @@ updates them there.
 
 | Plugin | Repo serves | Local build | Status |
 |---|---|---|---|
-| Tessera | 0.12.2 | 0.12.2 | built |
+| Tessera | 0.13.0 | 0.13.0 | built |
 | Remove Your Data | 0.5.3 | 0.5.3 | built |
 | Conversation | 0.4.9 | 0.4.9 | built |
 | Widgets | 0.1.0 | 0.1.0 | built |
