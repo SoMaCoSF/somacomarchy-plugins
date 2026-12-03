@@ -66,7 +66,7 @@ updates them there.
 | Widgets | 0.1.0 | 0.1.0 | built |
 | Memory (imbuuid-mem) | 0.2.1 | 0.2.1 | built |
 | Forma | 0.3.1 | 0.3.1 | built |
-| Manager | 0.1.2 | 0.1.2 | built |
+| Manager | 0.1.3 | 0.1.3 | built |
 | Preflight | 0.4.2 | 0.4.2 | built |
 | CLI | 0.2.6 | 0.2.6 | built |
 | Container | 0.5.2 | 0.5.2 | built |
