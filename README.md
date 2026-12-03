@@ -62,13 +62,13 @@ updates them there.
 |---|---|---|---|
 | Tessera | 0.12.0 | 0.12.0 | device-proven |
 | Remove Your Data | 0.5.0 (branch `imbuement-first-class`) | 0.5.0 | device-proven |
-| Conversation | 0.4.2 | 0.4.2 | built |
+| Conversation | 0.4.3 | 0.4.3 | built |
 | Memory (imbuuid-mem) | 0.2.0 | 0.2.0 | built |
 | Forma | 0.3.0 | 0.3.0 | built |
 | Manager | 0.1.1 | 0.1.1 | built |
-| Preflight | 0.2.3 | 0.2.3 | built |
+| Preflight | 0.2.4 | 0.2.4 | built |
 | CLI | 0.1.1 | 0.1.1 | built |
-| Container | 0.1.0 | 0.1.0 | built |
+| Container | 0.1.1 | 0.1.1 | built |
 | Imbue Seat | no repo (package route) | 1.0.0 | built |
 | Imbue Theme | no repo | design only | design |
 
@@ -145,9 +145,11 @@ target, `omarchy-shell somacomarchy.conversation open`.
 
 - Repo: https://github.com/SoMaCoSF/omarchy-conversation
 - Install: `omarchy plugin add https://github.com/SoMaCoSF/omarchy-conversation --enable`
-- Versions: the repo serves 0.4.2 (landed 2026-12-02): the container
-  migration (SOM-DOC-11056) — a `container` section in its registration
-  and a Content.qml the panel container loads; the standalone panel is
+- Versions: the repo serves 0.4.3 (landed 2026-12-02): the
+  SOM-DOC-11058 keymap adopted verbatim in the container registration
+  (8 entries). Before it, 0.4.2: the container migration
+  (SOM-DOC-11056) — a `container` section in its registration and a
+  Content.qml the panel container loads; the standalone panel is
   unchanged. Before it, 0.4.1: the two doors
   and the tab grammar (0.2.0), then the conformance build (the update
   button, the State tab, the Docs seat). The build on the founder's box
@@ -275,11 +277,14 @@ nothing and starts nothing.
 
 - Repo: https://github.com/SoMaCoSF/omarchy-preflight
 - Install: `omarchy plugin add https://github.com/SoMaCoSF/omarchy-preflight --enable`
-- Versions: the repo serves 0.2.3, landed 2026-12-02 (SOM-DOC-11056):
-  the container migration — a chat-surface.json registering preflight
-  with a `container` section and a preflight-context adapter, plus a
-  Content.qml the panel container loads; the standalone panel is
-  unchanged. Before it, 0.2.2 (SOM-DOC-11044).
+- Versions: the repo serves 0.2.4, landed 2026-12-02 (SOM-DOC-11058):
+  the 11058 keymap adopted verbatim in the container registration
+  (13 entries; the Esc declaration dropped — a reserved key).
+  Before it, 0.2.3: the container migration — a chat-surface.json
+  registering preflight with a `container` section and a
+  preflight-context adapter, plus a Content.qml the panel container
+  loads; the standalone panel is unchanged. Before it, 0.2.2
+  (SOM-DOC-11044).
   0.2.1 is the update-check authority fix: the clone fetched in the
   check run grades; the manifest fetch is advisory, and a lagging
   fetch is noted in the result, never a veto.
@@ -346,7 +351,9 @@ and a conversation box docked to the displayed instance.
 
 - Repo: https://github.com/SoMaCoSF/omarchy-container
 - Install: `omarchy plugin add https://github.com/SoMaCoSF/omarchy-container --enable`
-- Versions: the repo serves 0.1.0, landed 2026-12-02 (SOM-DOC-11056).
+- Versions: the repo serves 0.1.1, landed 2026-12-02 (SOM-DOC-11058):
+  the keybinding reconciliation — keys.json adopts the 11058 global
+  map, the loader reads the full KB2 shape, problems stated not fatal.
 - Admission is the birth act: the container checks the
   surface's registration, enforces its declared capability
   ceiling (an over-request is refused and receipted, never
@@ -356,8 +363,8 @@ and a conversation box docked to the displayed instance.
   the container instantiates the surface's declared content
   component (its registration's `container.content`) with a
   QML Loader inside the container window and hands it the
-  instance context. Conversation (0.4.2) and Preflight
-  (0.2.3) are the migrated surfaces; any other plugin is
+  instance context. Conversation (0.4.3) and Preflight
+  (0.2.4) are the migrated surfaces; any other plugin is
   listed in the State view with the reason it is not
   admitted.
 - Session recording: every receipt the container writes

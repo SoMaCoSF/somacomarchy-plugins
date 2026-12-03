@@ -23,7 +23,7 @@
   "name": "Conversation",
   "repo": "https://github.com/SoMaCoSF/omarchy-conversation",
   "status": "built",
-  "version": "0.4.2"
+  "version": "0.4.3"
  },
  {
   "id": "somacomarchy.imbuuid-mem",
@@ -55,7 +55,7 @@
   "name": "Preflight",
   "repo": "https://github.com/SoMaCoSF/omarchy-preflight",
   "status": "built",
-  "version": "0.2.3"
+  "version": "0.2.4"
  },
  {
   "id": "somacomarchy.cli",
@@ -71,7 +71,7 @@
   "name": "Container",
   "repo": "https://github.com/SoMaCoSF/omarchy-container",
   "status": "built",
-  "version": "0.1.0"
+  "version": "0.1.1"
  },
  {
   "id": "somacomarchy.imbue-seat",
