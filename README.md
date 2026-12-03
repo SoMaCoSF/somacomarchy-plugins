@@ -62,7 +62,7 @@ updates them there.
 |---|---|---|---|
 | Tessera | 0.12.0 | 0.12.0 | device-proven |
 | Remove Your Data | 0.5.0 (branch `imbuement-first-class`) | 0.5.0 | device-proven |
-| Conversation | 0.4.3 | 0.4.3 | built |
+| Conversation | 0.4.5 | 0.4.5 | built |
 | Memory (imbuuid-mem) | 0.2.0 | 0.2.0 | built |
 | Forma | 0.3.0 | 0.3.0 | built |
 | Manager | 0.1.1 | 0.1.1 | built |
