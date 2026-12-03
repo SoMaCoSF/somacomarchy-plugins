@@ -124,5 +124,15 @@
     "repo": "https://github.com/SoMaCoSF/omarchy-widget-board",
     "status": "built",
     "version": "0.1.1"
+  },
+  {
+    "id": "somacomarchy.container-redo",
+    "install": "omarchy plugin add https://github.com/SoMaCoSF/omarchy-container --enable",
+    "name": "Container",
+    "repo": "https://github.com/SoMaCoSF/omarchy-container-redo",
+    "status": "built",
+    "version": "0.1.0",
+    "note": "God's View landed 2026-12-02 (SOM-DOC-11056): the switcher merges this index with the box's local scan — every panel with its state, greyed rows select-to-act.",
+    "head": "f1ecea3"
   }
 ]
