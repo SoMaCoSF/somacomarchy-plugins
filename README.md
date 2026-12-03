@@ -68,7 +68,7 @@ updates them there.
 | Forma | 0.3.0 | 0.3.0 | built |
 | Manager | 0.1.1 | 0.1.1 | built |
 | Preflight | 0.4.2 | 0.4.2 | built |
-| CLI | 0.2.2 | 0.2.2 | built |
+| CLI | 0.2.3 | 0.2.3 | built |
 | Container | 0.5.1 | 0.5.1 | built |
 | Imbue Seat | no repo (package route) | 1.0.0 | built |
 | Imbue Theme | no repo | design only | design |
