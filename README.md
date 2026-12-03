@@ -66,7 +66,7 @@ updates them there.
 | Memory (imbuuid-mem) | 0.2.0 | 0.2.0 | built |
 | Forma | 0.3.0 | 0.3.0 | built |
 | Manager | 0.1.1 | 0.1.1 | built |
-| Preflight | 0.3.0 | 0.3.0 | built |
+| Preflight | 0.4.0 | 0.4.0 | built |
 | CLI | 0.2.2 | 0.2.2 | built |
 | Container | 0.3.1 | 0.3.1 | built |
 | Imbue Seat | no repo (package route) | 1.0.0 | built |
@@ -277,7 +277,23 @@ nothing and starts nothing.
 
 - Repo: https://github.com/SoMaCoSF/omarchy-preflight
 - Install: `omarchy plugin add https://github.com/SoMaCoSF/omarchy-preflight --enable`
-- Versions: the repo serves 0.3.0, landed 2026-12-02:
+- Versions: the repo serves 0.4.0, landed 2026-12-03
+  (SOM-DOC-11044): self-healing for the platform.
+  Enablement is graded from the running shell's effective
+  config (shell listShellConfig) cross-checked against the
+  user shell.json under the shell's own rule — read in the
+  shell's source: setEnabled records a bar-widget plugin
+  in bar.layout, never in plugins[], and a conflict
+  between the readings grades UNKNOWN and never heals;
+  the aliases block is graded by cli-install's own
+  begin/end marker rule. Platform rows carry computed heal
+  actions (fleet install / enable / update, registration
+  stale copy, the CLI block and command placement) behind
+  `bin/preflight-heal` and the panel's Heal buttons — one
+  attempt per row per run, every heal receipted; system
+  and toolchain items never heal. Before it, 0.3.1: the
+  last-verdict container widget declared (SOM-DOC-11054
+  §11). Before it, 0.3.0, landed 2026-12-02:
   fleet-derived coverage — the fleet rows are generated from
   this index and the plugins' own records (registration,
   state, update state and snapshots per installed plugin),
