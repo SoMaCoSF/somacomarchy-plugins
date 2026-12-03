@@ -61,8 +61,8 @@ updates them there.
 | Plugin | Repo serves | Local build | Status |
 |---|---|---|---|
 | Tessera | 0.13.0 | 0.13.0 | built |
-| Remove Your Data | 0.5.3 | 0.5.3 | built |
-| Conversation | 0.4.9 | 0.4.9 | built |
+| Remove Your Data | 0.5.4 | 0.5.4 | built |
+| Conversation | 0.4.10 | 0.4.10 | built |
 | Widgets | 0.1.0 | 0.1.0 | built |
 | Memory (imbuuid-mem) | 0.2.1 | 0.2.1 | built |
 | Forma | 0.5.4 | 0.5.4 | built |
