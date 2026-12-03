@@ -55,7 +55,7 @@
     "name": "Preflight",
     "repo": "https://github.com/SoMaCoSF/omarchy-preflight",
     "status": "built",
-    "version": "0.1.0"
+    "version": "0.2.1"
   },
   {
     "id": "somacomarchy.imbue-seat",
