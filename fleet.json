@@ -73,9 +73,9 @@
     "name": "Container",
     "repo": "https://github.com/SoMaCoSF/omarchy-container",
     "status": "built",
-    "version": "0.3.1",
+    "version": "0.3.2",
     "note": "God's View landed 2026-12-02 (SOM-DOC-11056): the switcher merges this index with the box's local scan — every panel with its state, greyed rows select-to-act.",
-    "head": "c91bfaf"
+    "head": "dfee97a"
   },
   {
     "id": "somacomarchy.imbue-seat",
