@@ -65,7 +65,7 @@ updates them there.
 | Memory (imbuuid-mem) | 0.2.0 | 0.2.0 | built |
 | Forma | 0.3.0 | 0.3.0 | built |
 | Manager | 0.1.1 | 0.1.1 | built |
-| Preflight | 0.2.1 | 0.2.1 | built |
+| Preflight | 0.2.2 | 0.2.2 | built |
 | Imbue Seat | no repo (package route) | 1.0.0 | built |
 | Imbue Theme | no repo | design only | design |
 
@@ -269,7 +269,7 @@ nothing and starts nothing.
 
 - Repo: https://github.com/SoMaCoSF/omarchy-preflight
 - Install: `omarchy plugin add https://github.com/SoMaCoSF/omarchy-preflight --enable`
-- Versions: the repo serves 0.2.1, landed 2026-12-02 (SOM-DOC-11044).
+- Versions: the repo serves 0.2.2, landed 2026-12-02 (SOM-DOC-11044).
   0.2.1 is the update-check authority fix: the clone fetched in the
   check run grades; the manifest fetch is advisory, and a lagging
   fetch is noted in the result, never a veto.
