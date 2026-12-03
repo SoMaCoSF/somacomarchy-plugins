@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1240 724" width="1240" height="724" font-family="ui-monospace, 'IBM Plex Mono', Menlo, Consolas, monospace">
+<rect x="0" y="0" width="1240" height="724" fill="#08090A"/>
+<text x="40" y="48" font-size="13" fill="#9A978E" text-anchor="start" letter-spacing="3" >WIRE-IN · SOMACOMARCHY.CONTAINER</text>
+<text x="40" y="92" font-size="30" fill="#E8E6E1" text-anchor="start" font-weight="bold" >Container: the one panel container</text>
+<text x="40" y="120" font-size="14" fill="#9A978E" text-anchor="start" >v0.1.0 · repo serves 0.1.0 · BUILT (SOM-DOC-11056)</text>
+<polygon points="248,332 202,402 110,402 64,332 110,262 202,262" fill="#101214" stroke="#E8E6E1" stroke-width="2"/>
+<text x="156" y="338" font-size="17" fill="#E8E6E1" text-anchor="middle" font-weight="bold" >CONTAINER</text>
+<text x="156" y="444" font-size="11" fill="#9A978E" text-anchor="middle" >somacomarchy.container</text>
+<text x="156" y="476" font-size="11" fill="#565A60" text-anchor="middle" letter-spacing="2" >THE PANEL</text>
+<text x="296" y="176" font-size="12" fill="#9A978E" text-anchor="start" letter-spacing="2" >CALLER BINS · THE PANEL'S OWN VERBS</text>
+<rect x="296" y="190" width="360" height="52" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="312" y="212" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >container-admit</text>
+<text x="312" y="230" font-size="12" fill="#9A978E" text-anchor="start" >admission + close · mints the session UUID</text>
+<rect x="296" y="250" width="360" height="52" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="312" y="272" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >container-state</text>
+<text x="312" y="290" font-size="12" fill="#9A978E" text-anchor="start" >settings · the display act · the session read</text>
+<rect x="296" y="310" width="360" height="52" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="312" y="332" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >container-probe</text>
+<text x="312" y="350" font-size="12" fill="#9A978E" text-anchor="start" >discovery + instances as one JSON object</text>
+<rect x="296" y="370" width="360" height="52" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="312" y="392" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >container-capture</text>
+<text x="312" y="410" font-size="12" fill="#9A978E" text-anchor="start" >the Omasnap route, delegated (CT8)</text>
+<rect x="296" y="430" width="360" height="52" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="312" y="452" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >container-artifacts</text>
+<text x="312" y="470" font-size="12" fill="#9A978E" text-anchor="start" >the artifact door (CT29-32)</text>
+<rect x="296" y="490" width="360" height="52" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="312" y="512" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >container-receipt</text>
+<text x="312" y="530" font-size="12" fill="#9A978E" text-anchor="start" >receipts for non-state acts</text>
+<line x1="252" y1="332" x2="292" y2="332" stroke="#E8E6E1" stroke-width="1"/>
+<line x1="292" y1="332" x2="283.6812785923078" y2="335.434948928471" stroke="#E8E6E1" stroke-width="1"/>
+<line x1="292" y1="332" x2="283.6812785923078" y2="328.565051071529" stroke="#E8E6E1" stroke-width="1"/>
+<text x="736" y="176" font-size="12" fill="#9A978E" text-anchor="start" letter-spacing="2" >CALLS</text>
+<rect x="736" y="190" width="464" height="52" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="752" y="212" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >chat-surface.json registrations</text>
+<text x="752" y="230" font-size="12" fill="#9A978E" text-anchor="start" >discovery over the installed plugins dir</text>
+<rect x="736" y="250" width="464" height="52" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="752" y="272" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >the surfaces' Content.qml</text>
+<text x="752" y="290" font-size="12" fill="#9A978E" text-anchor="start" >instantiated by Loader in the container window (OPEN-6)</text>
+<rect x="736" y="310" width="464" height="52" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="752" y="332" font-size="15" fill="#E8E6E1" text-anchor="start" font-weight="bold" >bin/conversation-ask</text>
+<text x="752" y="350" font-size="12" fill="#9A978E" text-anchor="start" >the box's source channel, in the conversation tree</text>
+<line x1="660" y1="332" x2="732" y2="332" stroke="#E8E6E1" stroke-width="1"/>
+<line x1="732" y1="332" x2="723.6812785923079" y2="335.434948928471" stroke="#E8E6E1" stroke-width="1"/>
+<line x1="732" y1="332" x2="723.6812785923079" y2="328.565051071529" stroke="#E8E6E1" stroke-width="1"/>
+<text x="736" y="380" font-size="12" fill="#565A60" text-anchor="start" >Header: switcher · panel id · session UUID · Capture / Detach</text>
+<text x="736" y="398" font-size="12" fill="#565A60" text-anchor="start" >/ Duplicate / Close · Keys popup (global map + the displayed</text>
+<text x="736" y="416" font-size="12" fill="#565A60" text-anchor="start" >panel's declared keys)</text>
+<line x1="40" y1="560" x2="1200" y2="560" stroke="#2A2D31" stroke-width="1"/>
+<text x="40" y="592" font-size="12" fill="#9A978E" text-anchor="start" letter-spacing="2" >WRITES</text>
+<rect x="40" y="608" width="448" height="36" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="52" y="631" font-size="13" fill="#E8E6E1" text-anchor="start" >records.jsonl · every receipt carries its sessionUuid</text>
+<rect x="500" y="608" width="320" height="36" fill="#101214" stroke="#2A2D31" stroke-width="1"/>
+<text x="512" y="631" font-size="13" fill="#E8E6E1" text-anchor="start" >instances.json · the switcher's truth</text>
+<text x="40" y="684" font-size="12" fill="#9A978E" text-anchor="start" letter-spacing="2" >UPDATE</text>
+<text x="120" y="684" font-size="13" fill="#E8E6E1" text-anchor="start" >bin/container-update applies the 11016 flow against its own repo</text>
+</svg>

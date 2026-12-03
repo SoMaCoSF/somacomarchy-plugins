@@ -331,6 +331,24 @@ def main():
          "bin/cli-update applies the 11016 flow · after a plugin update, one Install / Repair tap brings the installed command current",
          callnote="Tabs: Status · State · Docs · no chat surface registered: the command's agent face lives in the CLI itself")
 
+    wire("wire-container.svg", "WIRE-IN · SOMACOMARCHY.CONTAINER",
+         "Container: the one panel container",
+         "v0.1.0 · repo serves 0.1.0 · BUILT (SOM-DOC-11056)",
+         "CONTAINER", "somacomarchy.container",
+         [("container-admit", "admission + close · mints the session UUID"),
+          ("container-state", "settings · the display act · the session read"),
+          ("container-probe", "discovery + instances as one JSON object"),
+          ("container-capture", "the Omasnap route, delegated (CT8)"),
+          ("container-artifacts", "the artifact door (CT29-32)"),
+          ("container-receipt", "receipts for non-state acts")],
+         [("chat-surface.json registrations", "discovery over the installed plugins dir"),
+          ("the surfaces' Content.qml", "instantiated by Loader in the container window (OPEN-6)"),
+          ("bin/conversation-ask", "the box's source channel, in the conversation tree")],
+         ["records.jsonl · every receipt carries its sessionUuid",
+          "instances.json · the switcher's truth"],
+         "bin/container-update applies the 11016 flow against its own repo",
+         callnote="Header: switcher · panel id · session UUID · Capture / Detach / Duplicate / Close · Keys popup (global map + the displayed panel's declared keys)")
+
     wire("wire-seat.svg", "WIRE-IN · SOMACOMARCHY.IMBUE-SEAT",
          "Imbue Seat: the app, seated on stock Omarchy",
          "v1.0.0 · package route, no plugin repo · BUILT · device proof (Wayland seat) still owed",

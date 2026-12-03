@@ -33,6 +33,7 @@ flowchart LR
   TES["omarchy-tessera"] --> BOX["an Omarchy box<br/>~/.config/omarchy/plugins/"]
   RYD["omarchy-remove-your-data"] --> BOX
   CON["omarchy-conversation"] --> BOX
+  CTR["omarchy-container"] --> BOX
   MEM["omarchy-imbuuid-mem"] --> BOX
   FOR["omarchy-forma"] --> BOX
   MAN["omarchy-manager"] --> BOX
@@ -61,12 +62,13 @@ updates them there.
 |---|---|---|---|
 | Tessera | 0.12.0 | 0.12.0 | device-proven |
 | Remove Your Data | 0.5.0 (branch `imbuement-first-class`) | 0.5.0 | device-proven |
-| Conversation | 0.4.1 | 0.4.1 | built |
+| Conversation | 0.4.2 | 0.4.2 | built |
 | Memory (imbuuid-mem) | 0.2.0 | 0.2.0 | built |
 | Forma | 0.3.0 | 0.3.0 | built |
 | Manager | 0.1.1 | 0.1.1 | built |
-| Preflight | 0.2.2 | 0.2.2 | built |
+| Preflight | 0.2.3 | 0.2.3 | built |
 | CLI | 0.1.1 | 0.1.1 | built |
+| Container | 0.1.0 | 0.1.0 | built |
 | Imbue Seat | no repo (package route) | 1.0.0 | built |
 | Imbue Theme | no repo | design only | design |
 
@@ -143,7 +145,10 @@ target, `omarchy-shell somacomarchy.conversation open`.
 
 - Repo: https://github.com/SoMaCoSF/omarchy-conversation
 - Install: `omarchy plugin add https://github.com/SoMaCoSF/omarchy-conversation --enable`
-- Versions: the repo serves 0.4.1 (landed 2026-12-02): the two doors
+- Versions: the repo serves 0.4.2 (landed 2026-12-02): the container
+  migration (SOM-DOC-11056) — a `container` section in its registration
+  and a Content.qml the panel container loads; the standalone panel is
+  unchanged. Before it, 0.4.1: the two doors
   and the tab grammar (0.2.0), then the conformance build (the update
   button, the State tab, the Docs seat). The build on the founder's box
   is 0.1.0, which ran there (the panel rendered, the thread was live,
@@ -270,7 +275,11 @@ nothing and starts nothing.
 
 - Repo: https://github.com/SoMaCoSF/omarchy-preflight
 - Install: `omarchy plugin add https://github.com/SoMaCoSF/omarchy-preflight --enable`
-- Versions: the repo serves 0.2.2, landed 2026-12-02 (SOM-DOC-11044).
+- Versions: the repo serves 0.2.3, landed 2026-12-02 (SOM-DOC-11056):
+  the container migration — a chat-surface.json registering preflight
+  with a `container` section and a preflight-context adapter, plus a
+  Content.qml the panel container loads; the standalone panel is
+  unchanged. Before it, 0.2.2 (SOM-DOC-11044).
   0.2.1 is the update-check authority fix: the clone fetched in the
   check run grades; the manifest fetch is advisory, and a lagging
   fetch is noted in the result, never a veto.
@@ -325,6 +334,44 @@ the panel is how it gets onto the box and stays current.
   `~/.local/state/omarchy/cli-panel`.
 
 ![CLI wire-in](diagrams/wire-cli.svg)
+
+### Container (`somacomarchy.container`): built
+
+The one panel container (SOM-DOC-11054, built as
+SOM-DOC-11056): every admitted surface renders as content
+inside this window under a common header — the switcher, the
+displayed instance's panel id and session UUID, the container
+verbs (Capture, Detach, Duplicate, Close), the artifact door,
+and a conversation box docked to the displayed instance.
+
+- Repo: https://github.com/SoMaCoSF/omarchy-container
+- Install: `omarchy plugin add https://github.com/SoMaCoSF/omarchy-container --enable`
+- Versions: the repo serves 0.1.0, landed 2026-12-02 (SOM-DOC-11056).
+- Admission is the birth act: the container checks the
+  surface's registration, enforces its declared capability
+  ceiling (an over-request is refused and receipted, never
+  clamped), and mints the session UUID itself — PROVISIONAL
+  ids under the K1 gate. Instances persist across restarts.
+- OPEN-6, the loading mechanism, is true content hosting:
+  the container instantiates the surface's declared content
+  component (its registration's `container.content`) with a
+  QML Loader inside the container window and hands it the
+  instance context. Conversation (0.4.2) and Preflight
+  (0.2.3) are the migrated surfaces; any other plugin is
+  listed in the State view with the reason it is not
+  admitted.
+- Session recording: every receipt the container writes
+  carries its session UUID as a pullable field;
+  `bin/container-state session <uuid>` reads a session's
+  ordered timeline back from the record log — a read, never
+  a re-execution. The header's shortcuts popup teaches the
+  global keymap (`keys.json`) over the displayed panel's
+  declared map.
+- Records: the container's own append-only `records.jsonl`,
+  mirrored into imbuuid-mem (kind `panel`, surface
+  `container`) when the mem plugin is installed.
+
+![Container wire-in](diagrams/wire-container.svg)
 
 ### Imbue Seat (`somacomarchy.imbue-seat`): built
 
