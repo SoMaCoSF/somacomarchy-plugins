@@ -15,7 +15,7 @@
     "note": "The imbued build (v0.5.0: chat, update contract, patch queue) lives on branch imbuement-first-class. A default plugin add installs the default branch; check out imbuement-first-class in the installed folder for the imbued build. Branch head d588d2c carries the update contract, the chat, and the tab conformance build (pushed 2026-12-02, on the founder's tap).",
     "repo": "https://github.com/SoMaCoSF/omarchy-remove-your-data",
     "status": "device-proven",
-    "version": "0.5.2",
+    "version": "0.5.3",
     "branch": "imbuement-first-class"
   },
   {
@@ -49,7 +49,7 @@
     "name": "Manager",
     "repo": "https://github.com/SoMaCoSF/omarchy-manager",
     "status": "built",
-    "version": "0.1.3"
+    "version": "0.1.4"
   },
   {
     "id": "somacomarchy.preflight",
@@ -76,7 +76,7 @@
     "name": "Container",
     "repo": "https://github.com/SoMaCoSF/omarchy-container",
     "status": "built",
-    "version": "0.5.2",
+    "version": "0.5.3",
     "note": "God's View landed 2026-12-02 (SOM-DOC-11056): the switcher merges this index with the box's local scan — every panel with its state, greyed rows select-to-act.",
     "head": "f1ecea3"
   },
@@ -123,6 +123,6 @@
     "note": "The widget board (SOM-DOC-11063): both widget forms at card size, data through the container machinery. Repo named omarchy-widget-board because omarchy-widgets already exists on the account (an unrelated 2026-09 project, untouched).",
     "repo": "https://github.com/SoMaCoSF/omarchy-widget-board",
     "status": "built",
-    "version": "0.1.0"
+    "version": "0.1.1"
   }
 ]
