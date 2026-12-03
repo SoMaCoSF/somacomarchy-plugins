@@ -58,7 +58,7 @@
     "note": "The repo serves v0.4.0 (landed 2026-12-03, SOM-DOC-11044): self-healing for the platform — enablement graded from the running shell's effective config cross-checked against the user shell.json under the shell's own rule (bar.layout is where bar-widget plugins are enabled; a conflict grades UNKNOWN and never heals), the aliases block graded by cli-install's own marker rule, and computed heal actions (fleet install/enable/update, registration stale copy, CLI block + placement) behind bin/preflight-heal and the panel's Heal buttons; system/toolchain items never heal. The box still runs v0.3.1 until the founder updates it there.",
     "repo": "https://github.com/SoMaCoSF/omarchy-preflight",
     "status": "built",
-    "version": "0.4.4",
+    "version": "0.4.5",
     "head": "04bc5f7"
   },
   {
