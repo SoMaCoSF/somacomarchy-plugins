@@ -68,7 +68,7 @@ updates them there.
 | Manager | 0.1.1 | 0.1.1 | built |
 | Preflight | 0.3.0 | 0.3.0 | built |
 | CLI | 0.2.1 | 0.2.1 | built |
-| Container | 0.2.0 | 0.2.0 | built |
+| Container | 0.3.1 | 0.3.1 | built |
 | Imbue Seat | no repo (package route) | 1.0.0 | built |
 | Imbue Theme | no repo | design only | design |
 
@@ -359,7 +359,7 @@ and a conversation box docked to the displayed instance.
 
 - Repo: https://github.com/SoMaCoSF/omarchy-container
 - Install: `omarchy plugin add https://github.com/SoMaCoSF/omarchy-container --enable`
-- Versions: the repo serves 0.2.0, landed 2026-12-02 (SOM-DOC-11056):
+- Versions: the repo serves 0.3.1, landed 2026-12-02 (SOM-DOC-11056):
   God's View — the switcher merges the fleet index with the local
   scan, greyed rows select-to-act; Settings and Docs are own seats.
 - Admission is the birth act: the container checks the
